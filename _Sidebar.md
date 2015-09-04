@@ -1,5 +1,7 @@
 * **[[Home]]**
 * **Documentos de Projeto**
+    * [[Pareamento]]
+    * [[Conhecimento]]
     * [[Equipe]]
     * [[Ferramentas]]
     * [[Licença]]
