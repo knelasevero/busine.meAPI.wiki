@@ -1,6 +1,6 @@
 |        |Lucas|Lanne|Gustavo|Filipe|
 |--------|-----|-----|-------|------|
-|Lanne   |     |     |       |      |
-|Gustavo |     |     |       |      |
-|Filipe  |     |     |       |      |
-|Lucas   |     |     |       |      |
+|Lucas   |  X  |     |       |      |
+|Lanne   |     |  X  |       |      |
+|Gustavo |     |     |   X   |      |
+|Filipe  |     |     |       |  X   |
