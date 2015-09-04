@@ -2,6 +2,7 @@
 * **Documentos de Projeto**
     * [[Pareamento]]
     * [[Conhecimento]]
+    * [[Paleta de Estilo]]
     * [[Equipe]]
     * [[Ferramentas]]
     * [[Licença]]
