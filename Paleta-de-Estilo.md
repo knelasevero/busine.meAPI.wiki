@@ -13,7 +13,7 @@ The packages should have this code style
 Universidade de Brasilia - FGA
 Técnicas de Programação, 2/2015
 
-@file NameOfFile.py
+@file name_of_file.py
 A description which can be long and explain the complete
 functionality of this module even with indented code examples.
 Class/Function however should not be documented here.
