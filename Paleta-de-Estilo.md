@@ -104,7 +104,8 @@ The imports will be follow pattern:
 1. Imports of the especific classes from the package (`from os import path`), ordered and separated each package.
 2. Import from entire package (`import os`).
 
-<pre><code>from django.template import RequestContext
+<pre><code>
+from django.template import RequestContext
 from django.http import HttpResponse
 
 from exception.validation_exceptions import *
