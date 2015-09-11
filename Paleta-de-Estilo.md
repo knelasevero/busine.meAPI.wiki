@@ -2,8 +2,8 @@
 
 This document defines the patterns of style and design adopted and is divided into three parts: Python, CSS and JavaScript.
 
-##Python
-####Header
+## 1. Python
+#### 1.1 Header
 The packages should have this code style
 <pre><code>#!/usr/bin/env python
 # coding: utf-8
@@ -22,7 +22,7 @@ Class/Function however should not be documented here.
 
 Only the main file from the package, which is the __init__.py inside the app folder, should have the informations about date, version and authors.
 
-####Comments
+#### 1.2 Comments
 The comments will be described into language of programming language.
 <pre><code># This is a simple comment.
 
@@ -56,11 +56,11 @@ Always indent.
         print 'Bus is far far away! '
 </code></pre>
 
-####Line Length
+#### 1.3 Line Length
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
-####Nomenclatures and Declarations
-#####Méthods and Functions
+#### 1.4 Nomenclatures and Declarations
+##### 1.4.1 Méthods and Functions
 Name of method/function into language of programming language, with initial into lowercase and, if it have more than one word, break with '_'. Arguments separated with one space after comma, following example.
 <pre><code>def function_sum(num1, num2):
     """ Make the algebric sum from num1 and num2
@@ -71,7 +71,7 @@ Name of method/function into language of programming language, with initial into
     """
 </code></pre>
 
-#####Classes
+##### 1.4.2 Classes
 Class name will be into language of programming language, initial uppercase and, if it have more than one word, break with letter into uppercase in the beginning of the other word. Each class have to have the comment with a short description.
 
 <pre><code>class BusLine():
@@ -82,13 +82,13 @@ Class name will be into language of programming language, initial uppercase and,
         # ...
 </code></pre>
 
-#####Variables
+##### 1.4.3 Variables
 Variables will be with meaning name, into language of programming language, with initial into uppercase and, if it have more than one word, break with '_'. One space will be among the variable and the attribution/comparison signal, as well as among attribution/comparison and value to be attributed/compared.
 
 <pre><code>cars_list = []
 car.model = '208'</code></pre>
 
-#####Tuples, Lists e Dictionaries
+##### 1.4.4 Tuples, Lists e Dictionaries
 Tuples, lists and dictionaries will be described into following pattern:
 
 <pre><code>tuple = (
@@ -98,7 +98,7 @@ Tuples, lists and dictionaries will be described into following pattern:
 )
 </code></pre>
 
-####Imports
+#### 1.5 Imports
 The imports will be follow pattern:
 
 1. Imports of the especific classes from the package (`from os import path`), ordered and separated each package.
@@ -114,8 +114,8 @@ import MySQLdb
 </code></pre>
 
 
-##CSS
-####Header
+## 2. CSS
+#### 2.1 Header
 <pre><code>
 /**
  * Universidade de Brasilia - FGA
@@ -128,7 +128,7 @@ import MySQLdb
 </code></pre>
 
 
-####Comments
+#### 2.2 Comments
 The comments should be written in English.
 <pre><code>/* This is a simple comment. */
 
@@ -142,7 +142,7 @@ The comments should be written in English.
    ========================================================================= */
 </code></pre>
 
-####Indent
+#### 2.3 Indent
 Use 2 spaces to indent.
 <pre><code>
 meta.foundation-mq-small {
@@ -160,11 +160,11 @@ Indent always.
 }
 </code></pre>
 
-####Line Length
+#### 2.4 Line Length
 Avoid lines longer than 120 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
-####Nomenclature and Declarations
-#####Class, Methods and Functions
+#### 2.5 Nomenclature and Declarations
+##### 2.5.1 Class, Methods and Functions
 Should use this model.
 <pre><code>
 .some-class {
@@ -176,7 +176,7 @@ Should use this model.
 }
 </code></pre>
 
-#####Shorthands
+#####2.5.2 Shorthands
 They should be similar from class.
 <pre><code>
 .text {
@@ -195,7 +195,7 @@ They should be similar from class.
   font-family: Verdana, Arial, Helvetica, sans-serif;}
 </code></pre>
 
-#####Variables
+#####2.5.3 Variables
 If it has, they should be like this:
 <pre><code>
 hr {
@@ -206,9 +206,9 @@ hr {
 </code></pre>
 
 
-##JavaScript
+##3. JavaScript
 
-###Header
+###3.1 Header
 <pre><code>
 /*
  * Universidade de Brasilia - FGA
@@ -218,7 +218,7 @@ hr {
 */
 </code></pre>
 
-####Comments
+####3.2 Comments
 The comments must be written in english.
 <pre><code>//This is a simple comment
 
@@ -226,7 +226,7 @@ The comments must be written in english.
 more than one line.*/
 </code></pre>
 
-####Identation
+####3.3 Identation
 The unit of indentation is one tab of four spaces.
 
 <pre><code>
@@ -238,7 +238,7 @@ else {
     }
 </code></pre>
 
-####Line Length
+####3.4 Line Length
 Avoid lines longer than 120 characters. When a statement won't fill in a single line, it may be necessary to break it.
 Place the breaks after an operator, specially a comma.
 The next line should be indented with 1 tab.
@@ -250,8 +250,8 @@ if(time == 20) {
     }
 </code></pre>
 
-####Nomenclature and Declarations
-#####Variables
+####3.5 Nomenclature and Declarations
+#####3.5.1 Variables
 All variables should be declared before use.
 It is preferred that each variable be given its own line and comment.
 They should be listed in alphabetical order.
@@ -263,7 +263,7 @@ Use of global variables should be minimized.
     var size;         // size of table
 </code></pre>
 
-#####Methods and Functions
+#####3.5.2 Methods and Functions
 
 All functions should be declared before they are used. 
 Inner functions should follow the var statement. 
@@ -301,7 +301,7 @@ that = {
 };
 </code></pre>
 
-#####Whitespace
+#####3.5.3 Whitespace
 Blank lines improve readability by setting off sections of code that are logically related.
 Blank spaces should be used in the following circumstances:
 
@@ -324,8 +324,8 @@ function inner(a, b) {
     }
 </code></pre>
 
-##HTML
-####Header
+##4. HTML
+####4.1 Header
 <pre><code>
 &lt;!--
 &lt;meta charset="utf-8">
@@ -336,7 +336,7 @@ GitHub: https://github.com/aldarionsevero/busine.meAPI
 -->
 </code></pre>
 
-####Identation
+####4.2 Identation
 For identation, use 2 spaces at a time.
 
 Don't mix tabs and spaces for identation.
@@ -351,7 +351,7 @@ Don't mix tabs and spaces for identation.
 }
 </code></pre>
 
-####Comments
+####4.3 Comments
 The comments are to be written in English, according to the programming language.
 
 <pre><code>&lt;!--This is a sinlge line comment-->
@@ -361,7 +361,7 @@ That occupies more
 than one line.-->
 </code></pre>
 
-####HTML Validity
+####4.4 HTML Validity
 Use valid HTML code unless that is not possible due to otherwise unattainable performance goals regarding file size.
 Using valid HTML is a measurable baseline quality attribute that contributes to learning about technical requirements and constraints, and 
 that ensures proper HTML usage.
@@ -378,7 +378,7 @@ that ensures proper HTML usage.
 &lt;article>This is only a test.&lt;/article>
 </code></pre>
 
-####Formatting
+####4.5 Formatting
 Use a new line for every block, list, or table element, and indent every such child element.
 Indent them if they are child elements of a block, list, or table element.
 If you run into issues around whitespace between list items it’s acceptable to put all li elements in one line. A linter is encouraged to 
@@ -405,7 +405,7 @@ throw a warning instead of an error.
 &lt;/table>
 </code></pre>
 
-####Quotation
+####4.6 Quotation
 When quoting attributes values, use double quotation marks.
 Use double ("") rather than single quotation marks ('') around attribute values.
 
@@ -416,7 +416,7 @@ Use double ("") rather than single quotation marks ('') around attribute values.
 &lt;a class="maia-button maia-button-secondary">Sign in&lt;/a>
 </code></pre>
 
-####Semantics
+####4.7 Semantics
 Use HTML according to its purpose.
 Use elements (sometimes incorrectly called “tags”) for what they have been created for. For example, use heading elements for headings, p 
 elements for paragraphs, a elements for anchors, etc.
@@ -430,7 +430,7 @@ Using HTML according to its purpose is important for accessibility, reuse, and c
 &lt;a href="recommendations/">All recommendations&lt;/a>
 </code></pre>
 
-####'type' Attributes.
+####4.8 'type' Attributes.
 
 Omit type attributes for style sheets and scripts.
 Do not use type attributes for style sheets (unless not using CSS) and scripts (unless not using JavaScript).
