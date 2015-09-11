@@ -42,7 +42,7 @@ whatever needs.
 list=[]
 </code></pre>
 
-####Indentation
+#### 1.3 Indentation
 Always use 4 spaces to indent.
 <pre><code>if __name__ == '__main__':
     print 'Hello, world'
@@ -56,11 +56,11 @@ Always indent.
         print 'Bus is far far away! '
 </code></pre>
 
-#### 1.3 Line Length
+#### 1.4 Line Length
 Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
-#### 1.4 Nomenclatures and Declarations
-##### 1.4.1 Méthods and Functions
+#### 1.5 Nomenclatures and Declarations
+##### 1.5.1 Méthods and Functions
 Name of method/function into language of programming language, with initial into lowercase and, if it have more than one word, break with '_'. Arguments separated with one space after comma, following example.
 <pre><code>def function_sum(num1, num2):
     """ Make the algebric sum from num1 and num2
@@ -71,7 +71,7 @@ Name of method/function into language of programming language, with initial into
     """
 </code></pre>
 
-##### 1.4.2 Classes
+##### 1.5.2 Classes
 Class name will be into language of programming language, initial uppercase and, if it have more than one word, break with letter into uppercase in the beginning of the other word. Each class have to have the comment with a short description.
 
 <pre><code>class BusLine():
@@ -82,13 +82,13 @@ Class name will be into language of programming language, initial uppercase and,
         # ...
 </code></pre>
 
-##### 1.4.3 Variables
+##### 1.5.3 Variables
 Variables will be with meaning name, into language of programming language, with initial into uppercase and, if it have more than one word, break with '_'. One space will be among the variable and the attribution/comparison signal, as well as among attribution/comparison and value to be attributed/compared.
 
 <pre><code>cars_list = []
 car.model = '208'</code></pre>
 
-##### 1.4.4 Tuples, Lists e Dictionaries
+##### 1.5.4 Tuples, Lists e Dictionaries
 Tuples, lists and dictionaries will be described into following pattern:
 
 <pre><code>tuple = (
@@ -98,7 +98,7 @@ Tuples, lists and dictionaries will be described into following pattern:
 )
 </code></pre>
 
-#### 1.5 Imports
+#### 1.6 Imports
 The imports will be follow pattern:
 
 1. Imports of the especific classes from the package (`from os import path`), ordered and separated each package.
