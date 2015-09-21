@@ -1,9 +1,9 @@
 |        |Lucas|Lanne|Gustavo|Filipe|
 |--------|:-----:|:-----:|:-------:|:------:|
-|Lucas   |  X    |       |     1    |        |
-|Lanne   |       |  X    |         |        |
-|Gustavo |       |       |     X   |        |
-|Filipe  |       |       |         |    X   |
+|Lucas   |  X    |       |     2    |   1     |
+|Lanne   |   X    |  X    |         |        |
+|Gustavo |    X   |   X    |     X   |    1  |
+|Filipe  |   X    |    X   |    X     |    X   |
 
 Disponibilidade:
 
